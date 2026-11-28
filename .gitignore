@@ -1,0 +1,21 @@
+
+# Visual Studio
+.vs/
+**/.vs/
+
+# Visual Studio Code
+.vscode/
+
+# Arquivos de compilação .NET
+**/bin/
+**/obj/
+
+# Arquivos temporários
+*.user
+*.suo
+*.cache
+
+# Configurações locais e segredos
+appsettings.Development.json
+.env
+.env.*
